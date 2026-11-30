@@ -5,6 +5,10 @@ export const CERAMIC_COLLECTION_SETTINGS = {
     name: 'Ecostone Cross Cut',
     arPlacement: 'floor',
   },
+   'lighting-units': {
+    name: 'Lighting Units',
+    arPlacement: 'floor',
+  },
   'wall-paintings': {
     name: 'Wall Paintings',
     arPlacement: 'wall',
@@ -14,13 +18,31 @@ export const CERAMIC_COLLECTION_SETTINGS = {
 // to its photograph. Replace the model files with a model that uses the same tile texture.
 export const CERAMIC_TEXTURES = [
   {
+    id: 'Boho',
+    collectionId: 'lighting-units',
+    name: 'Boho',
+    description: 'boho lighting unit',
+    thumbnail: './assets/thumbnails/fog-mosaic.webp',
+    glb: './assets/models/lighting.glb',
+    usdz: './assets/models/lighting.usdz',
+  },
+  {
+    id: 'classic',
+    collectionId: 'lighting-units',
+    name: 'Classic',
+    description: 'classic lighting unit',
+    thumbnail: './assets/thumbnails/classic.webp',
+    glb: './assets/models/lighting2.glb',
+    usdz: './assets/models/lighting2.usdz',
+  },
+  {
     id: 'Fog-Mosaic',
     collectionId: 'ecostone-cross-cut',
     name: 'Fog Mosaic',
     description: 'Ecostone Fog Cross Cut Matte (2x2) Mosaic Porcelain Tile',
     thumbnail: './assets/thumbnails/fog-mosaic.webp',
-    glb: './assets/models/lighting.glb',
-    usdz: './assets/models/lighting.usdz',
+    glb: './assets/models/fog-mosaic.glb',
+    usdz: './assets/models/fog-mosaic.usdz',
   },
   {
     id: 'Ecostone-Fossil',
