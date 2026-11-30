@@ -33,7 +33,7 @@ export const CERAMIC_TEXTURES = [
     description: 'black lighting unit',
     thumbnail: './assets/thumbnails/black.webp',
     glb: './assets/models/lighting2.glb',
-    usdz: './assets/models/lighting2.usdz',
+    usdz: './assets/models/lighting23.usdz',
   },
   {
     id: 'Fog-Mosaic',
