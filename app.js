@@ -1,6 +1,8 @@
+import { attachArPlacementGuide } from './ar-placement-guide.js';
 import { CERAMIC_COLLECTIONS, CERAMIC_TEXTURES } from './ceramic-textures.js';
 
 const viewer = document.querySelector('#rug-viewer');
+const placementGuideCopy = viewer.querySelector('.ar-placement-copy');
 const options = document.querySelector('#texture-options');
 const selectedLabel = document.querySelector('#selected-texture-label');
 const collectionLabel = document.querySelector('#collection-label');
@@ -20,6 +22,8 @@ const activeCollection = requestedCollection
   || CERAMIC_COLLECTIONS[0];
 let activeTexture = activeCollection.textures[0];
 let modelReady = false;
+
+attachArPlacementGuide(viewer);
 
 const isMobileDevice = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
 
@@ -74,6 +78,7 @@ function selectTexture(texture) {
   productDescription.textContent = texture.description;
   collectionLabel.textContent = activeCollection.name;
   placementNote.textContent = `Place on ${activeCollection.arPlacement} · AR preview`;
+  placementGuideCopy.textContent = `Move your phone slowly to find the ${activeCollection.arPlacement}`;
   selectedLabel.textContent = texture.name;
   window.history.replaceState({}, '', productUrl(texture));
 }
